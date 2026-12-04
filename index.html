@@ -6,57 +6,63 @@
 <title>Kahvecim · Gizlilik Politikası</title>
 <meta name="description" content="Kahvecim iOS oyununun gizlilik politikası / privacy policy.">
 <style>
+  @font-face { font-family: "Barlow"; font-weight: 500; src: url("fonts/Barlow-Medium.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "Barlow"; font-weight: 700; src: url("fonts/Barlow-Bold.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "Barlow"; font-weight: 800; src: url("fonts/Barlow-ExtraBold.ttf") format("truetype"); font-display: swap; }
   :root {
-    --ink: #1F1611;
-    --espresso: #2E1F17;
-    --roast: #4B3326;
-    --walnut: #6B4A35;
-    --caramel: #E3A857;
-    --foam: #FAF4EA;
-    --paper: #F1E6D6;
-    --sage: #7F9271;
-    --muted: #8E7B69;
+    --ink: #13241E;
+    --green: #1E3932;
+    --pine: #2E4D42;
+    --moss: #5E7A6E;
+    --leaf: #0E7A52;
+    --gold: #C9A45C;
+    --gold-deep: #9C7A36;
+    --bone: #FBFAF7;
+    --stone: #F2F0EB;
+    --mint: #E4EEE9;
+    --mint-deep: #CADDD3;
+    --muted: #7A8A83;
     --space-s: 8px;
     --space-m: 16px;
     --space-l: 28px;
     --space-xl: 56px;
-    --radius: 18px;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-    --sans: ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", system-ui, sans-serif;
+    --radius: 16px;
+    --sans: "Barlow", -apple-system, "Segoe UI", system-ui, sans-serif;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0;
-    background: var(--foam);
-    color: var(--roast);
-    font: 16px/1.65 var(--sans);
+    background: var(--bone);
+    color: var(--pine);
+    font: 500 17px/1.6 var(--sans);
   }
   .wrap { max-width: 720px; margin: 0 auto; padding: var(--space-xl) 22px; }
-  header { border-bottom: 1px solid var(--paper); padding-bottom: var(--space-l); margin-bottom: var(--space-l); }
+  header { border-bottom: 1px solid var(--mint-deep); padding-bottom: var(--space-l); margin-bottom: var(--space-l); }
   .eyebrow {
     font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase;
-    color: var(--sage); margin: 0 0 var(--space-s);
+    color: var(--gold-deep); margin: 0 0 var(--space-s);
   }
-  h1 { font-family: var(--serif); font-size: clamp(30px, 6vw, 42px); line-height: 1.1; color: var(--espresso); margin: 0; }
+  h1 { font-weight: 800; font-size: clamp(32px, 6vw, 44px); line-height: 1.05; letter-spacing: -0.01em; color: var(--green); margin: 0; }
   .meta { color: var(--muted); font-size: 14px; margin-top: var(--space-s); }
   nav.lang { display: flex; gap: var(--space-s); margin-top: var(--space-m); }
   nav.lang a {
-    font-size: 13px; font-weight: 700; color: var(--espresso); text-decoration: none;
-    padding: 6px 14px; border-radius: 999px; background: var(--paper);
+    font-size: 13px; font-weight: 700; color: var(--green); text-decoration: none;
+    padding: 6px 14px; border-radius: 999px; background: var(--mint);
   }
-  nav.lang a:hover { background: var(--caramel); }
+  nav.lang a:hover { background: var(--green); color: var(--gold); }
   .summary {
-    background: var(--paper); border-radius: var(--radius); padding: var(--space-m) 20px;
+    background: var(--green); color: var(--bone); border-radius: var(--radius); padding: var(--space-m) 20px;
     margin: 0 0 var(--space-l);
   }
   .summary p { margin: 0; }
-  h2 { font-family: var(--serif); font-size: 22px; color: var(--espresso); margin: var(--space-l) 0 var(--space-s); }
+  h2 { font-weight: 800; font-size: 22px; color: var(--green); margin: var(--space-l) 0 var(--space-s); }
   p, li { margin: 0 0 var(--space-s); }
   ul { padding-left: 20px; margin: 0 0 var(--space-m); }
-  a { color: var(--walnut); }
-  strong { color: var(--espresso); }
-  section + section { margin-top: var(--space-xl); padding-top: var(--space-l); border-top: 1px solid var(--paper); }
+  a { color: var(--leaf); text-underline-offset: 2px; }
+  strong { color: var(--green); }
+  .summary strong { color: var(--gold); }
+  section + section { margin-top: var(--space-xl); padding-top: var(--space-l); border-top: 1px solid var(--mint-deep); }
   footer { margin-top: var(--space-xl); color: var(--muted); font-size: 13px; }
 </style>
 </head>
